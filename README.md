@@ -86,9 +86,5 @@ FromPDFtoWORD/
 **pineapplebeat1**
 
 GitHub: [@pineapplebeat1](https://github.com/pineapplebeat1)
+Telegram: https://t.me/Pineapplebeat
 
----
-
-\<p align="center">
-&#x20; \<i>From PDF to Word — simple, fast and convenient.\</i>
-\</p>
